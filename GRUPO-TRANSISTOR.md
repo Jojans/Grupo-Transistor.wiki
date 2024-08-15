@@ -1,4 +1,3 @@
-# GRUPO TRANSISTOR
 ## Integrantes:
 ### Deciré Jaimes 
 ### Anderson Lemus
